@@ -35,18 +35,32 @@ Key dashboard components include:
 - Location-based sales insights
 - Detailed product performance analysis
 
-## Dashboard 
-- <a href="https://github.com/Neeraj-Dangwal/Sales-Analysis/blob/main/Dashboard_Screenshot/Dashboard.png">Dashboard</a>
-![Dashboard](https://github.com/Neeraj-Dangwal/Sales-Analysis/blob/main/Dashboard_Screenshot/Dashboard.png)
+## Dashboard
 
-- <a href="https://github.com/Neeraj-Dangwal/Sales-Analysis/blob/main/Dashboard_Screenshot/Business-insights.png">Business_Insight</a>
-![Business_Insight](https://github.com/Neeraj-Dangwal/Sales-Analysis/blob/main/Dashboard_Screenshot/Business-insights.png)
-
-- <a href="https://github.com/Neeraj-Dangwal/Sales-Analysis/blob/main/Dashboard_Screenshot/Detailed_Analysis.png">Detailed_Analysis</a>
-![Detailed_Analysis](https://github.com/Neeraj-Dangwal/Sales-Analysis/blob/main/Dashboard_Screenshot/Detailed_Analysis.png)
-
+### Sales Analytics Overview
+![Sales Analytics Overview](https://github.com/Neeraj-Dangwal/Fabrics_Project/blob/main/Screenshot/Sales_analytics_overview.png)
 
 ---
+
+## Microsoft Fabric Project
+
+### Data Pipeline
+![Pipeline](https://github.com/Neeraj-Dangwal/Fabrics_Project/blob/main/Screenshot/Pipeline.png)
+
+### Sales Lakehouse
+![Lakehouse](https://github.com/Neeraj-Dangwal/Fabrics_Project/blob/main/Screenshot/Sales_lakehouse.png)
+
+### Sales Warehouse
+![Warehouse](https://github.com/Neeraj-Dangwal/Fabrics_Project/blob/main/Screenshot/Sales_warehouse.png)
+
+---
+
+## Key Insights
+
+- Sales performance varies across regions.
+- Product categories contribute differently to total revenue.
+- Customer analysis helps identify top-performing customers.
+- Monthly trends help track sales performance.
 
 ## Key Insights
 - Sales performance varies significantly across regions.
